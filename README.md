@@ -6,6 +6,8 @@ Typical users are stores that sell a small range of products, B2B and wholesale 
 
 Product page: [kishansavaliya.com/magento-2-disable-wishlist-compare.html](https://kishansavaliya.com/magento-2-disable-wishlist-compare.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Master switch plus separate toggles for Wishlist and Compare, so either feature can be disabled on its own.
